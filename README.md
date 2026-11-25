@@ -19,7 +19,7 @@ I build computer vision and multimodal AI wherever it can make a real difference
 
 ### 🟢 Right now
 
-| | |
+| Focus | What I'm doing |
 |---|---|
 | ❄️ **Researching** | Can a dashcam tell us how well winter roads are cleared? Teaching AI to read 200k+ road images and measure how fast roads become safe after a snowstorm. |
 | 🧠 **Building** | AI that supports neurosurgeons' treatment decisions for lower-back spine conditions, with Kasr Al Ainy, Cairo University. |
