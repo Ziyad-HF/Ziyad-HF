@@ -1,10 +1,10 @@
-<a href="https://ziyad-hf.github.io">
+<a href="https://ziyad-elfayoumy.is-a.dev">
   <img src="assets/banner.svg" alt="Ziyad ElFayoumy — Medical & Transportation AI Researcher. Edmonton, Hangzhou, Cairo." width="100%">
 </a>
 
 <p align="center">
-  <a href="https://ziyad-hf.github.io"><img src="https://img.shields.io/badge/Website-ziyad--elfayoumy-0f766e?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
-  <a href="https://ziyad-hf.github.io/terminal/"><img src="https://img.shields.io/badge/Terminal_mode-%3E__-111?style=for-the-badge&logo=gnubash&logoColor=39ff7a" alt="Terminal mode"></a>
+  <a href="https://ziyad-elfayoumy.is-a.dev"><img src="https://img.shields.io/badge/Website-ziyad--elfayoumy.is--a.dev-0f766e?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
+  <a href="https://ziyad-elfayoumy.is-a.dev/terminal/"><img src="https://img.shields.io/badge/Terminal_mode-%3E__-111?style=for-the-badge&logo=gnubash&logoColor=39ff7a" alt="Terminal mode"></a>
   <a href="https://www.linkedin.com/in/ziyad-el-fayoumy/"><img src="https://img.shields.io/badge/LinkedIn-Ziyad_ElFayoumy-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:ziyad.h.elfayoumy@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hi-e07a3f?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
@@ -17,6 +17,8 @@
 
 I build computer vision and multimodal AI wherever it can make a real difference, from **helping clinicians make decisions** to **keeping winter roads safe**. I'm an M.Sc. student in Transportation Engineering and a Graduate Research Fellow at the **University of Alberta** (GeoTrans Lab), with a B.Sc. in Systems & Biomedical Engineering from **Cairo University**.
 
+🌐 For the full story (an interactive map of my journey, a clickable timeline, every project and certificate), visit **[ziyad-elfayoumy.is-a.dev](https://ziyad-elfayoumy.is-a.dev)**.
+
 ### 🟢 Right now
 
 | Focus | What I'm doing |
@@ -24,6 +26,7 @@ I build computer vision and multimodal AI wherever it can make a real difference
 | ❄️ **Researching** | Can a dashcam tell us how well winter roads are cleared? Teaching AI to read 200k+ road images and measure how fast roads become safe after a snowstorm. |
 | 🧠 **Building** | AI that supports neurosurgeons' treatment decisions for lower-back spine conditions, with Kasr Al Ainy, Cairo University. |
 | 🎤 **Presenting** | Paper accepted for presentation at the **TRB Annual Meeting 2027**; under review at the *Canadian Journal of Civil Engineering*. |
+| 🙌 **Community** | Event Coordinator at the ITE University of Alberta Student Chapter; volunteer with the Muslim Students' Association. |
 | 🤝 **Open to** | Research and industry roles in applied AI and computer vision: healthcare, transportation, smart cities. |
 
 ### 🧭 Two fields, one method
@@ -38,6 +41,12 @@ I build computer vision and multimodal AI wherever it can make a real difference
                    2. test it honestly
                    3. make it useful in the real world
 ```
+
+### 📄 Publication
+
+**Data-Centric Quality Control for Reliable Winter Road Surface Condition Classification from Dashcam Imagery**<br>
+Before you trust an AI model, you need to trust its data. This paper shows a practical way to clean up road condition images so the AI's results can be relied on.<br>
+✅ Accepted for presentation at the **TRB Annual Meeting, Jan 2027** &nbsp;·&nbsp; ⏳ Under review at the *Canadian Journal of Civil Engineering*
 
 ### ⭐ Featured work
 
@@ -99,7 +108,7 @@ Predicts intended hand movements from brain signals (EEG), served through a Flas
 
 ### 🏅 Highlights
 
-🥇 1st of 259, Dell *Envision the Future* 2025 &nbsp;·&nbsp; 🎓 UAlberta Graduate Recruitment Scholarship &nbsp;·&nbsp; 💰 ITIDA grant &nbsp;·&nbsp; 🥉 3rd, STP Level Up 3.0 &nbsp;·&nbsp; 🥇 #1, GDSC ML Workshop &nbsp;·&nbsp; 📺 BBC Arabic 4Tech
+🥇 1st of 259, Dell *Envision the Future* 2025 &nbsp;·&nbsp; 📄 TRB 2027 paper &nbsp;·&nbsp; 🎓 UAlberta Graduate Recruitment Scholarship &nbsp;·&nbsp; 💰 ITIDA grant &nbsp;·&nbsp; 🥉 3rd, STP Level Up 3.0 &nbsp;·&nbsp; 🥇 #1, GDSC ML Workshop &nbsp;·&nbsp; 📺 BBC Arabic 4Tech
 
 ### 🛠 Toolbox
 
