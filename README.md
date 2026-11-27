@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://ziyad-elfayoumy.is-a.dev"><img src="https://img.shields.io/badge/Website-ziyad--elfayoumy.is--a.dev-0f766e?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
-  <a href="https://ziyad-elfayoumy.is-a.dev/terminal/"><img src="https://img.shields.io/badge/Terminal_mode-%3E__-111?style=for-the-badge&logo=gnubash&logoColor=39ff7a" alt="Terminal mode"></a>
+  <a href="https://ziyad-elfayoumy.is-a.dev/cloud/"><img src="https://img.shields.io/badge/3D_version-point_cloud-111?style=for-the-badge&logo=threedotjs&logoColor=9fd6ff" alt="3D version"></a>
   <a href="https://www.linkedin.com/in/ziyad-el-fayoumy/"><img src="https://img.shields.io/badge/LinkedIn-Ziyad_ElFayoumy-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:ziyad.h.elfayoumy@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hi-e07a3f?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
